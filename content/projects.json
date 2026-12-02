@@ -1655,7 +1655,7 @@
       },
       {
         "heading": "A tool for people and agents",
-        "body": "People browse and edit through the web UI. Agents traverse the same knowledge through read-only MCP tools and author changes through Git. The public v0.2.0 release, Homebrew tap, Windows package, and read-only demo make the project available beyond a source checkout."
+        "body": "People browse and edit through the web UI. Agents traverse the same knowledge through read-only MCP tools and author changes through Git. The public v0.2.0 release, Homebrew tap, and Windows package make the project available beyond a source checkout."
       }
     ],
     "actions": [
@@ -1666,10 +1666,6 @@
       {
         "label": "v0.2.0 release",
         "url": "https://github.com/AndreaBozzo/gitnodes/releases/tag/v0.2.0"
-      },
-      {
-        "label": "Live demo",
-        "url": "https://gitnodes-demo-production.up.railway.app"
       }
     ],
     "translations": {
@@ -1686,7 +1682,7 @@
           },
           {
             "heading": "Uno strumento per persone e agenti",
-            "body": "Le persone esplorano e modificano dalla UI web. Gli agenti navigano la stessa conoscenza tramite strumenti MCP in sola lettura e scrivono tramite Git. La release pubblica v0.2.0, il tap Homebrew, il pacchetto Windows e la demo in sola lettura lo rendono accessibile senza compilare il sorgente."
+            "body": "Le persone esplorano e modificano dalla UI web. Gli agenti navigano la stessa conoscenza tramite strumenti MCP in sola lettura e scrivono tramite Git. La release pubblica v0.2.0, il tap Homebrew e il pacchetto Windows lo rendono accessibile senza compilare il sorgente."
           }
         ],
         "actions": [
@@ -1697,10 +1693,6 @@
           {
             "label": "Release v0.2.0",
             "url": "https://github.com/AndreaBozzo/gitnodes/releases/tag/v0.2.0"
-          },
-          {
-            "label": "Demo online",
-            "url": "https://gitnodes-demo-production.up.railway.app"
           }
         ]
       }
