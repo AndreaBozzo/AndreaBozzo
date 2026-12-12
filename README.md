@@ -53,19 +53,19 @@ Contributions to the broader open source ecosystem beyond my own repositories.
 
 <!-- EXTERNAL_CONTRIBUTIONS:START -->
 <details>
-<summary><strong>70 merged PRs across 34 upstream projects</strong> · 240.9k combined stars</summary>
+<summary><strong>70 merged PRs across 34 upstream projects</strong> · 241.1k combined stars</summary>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Projects-34-blue?style=flat-square" alt="Projects"/>
   <img src="https://img.shields.io/badge/PRs_Merged-70-success?style=flat-square" alt="PRs Merged"/>
-  <img src="https://img.shields.io/badge/Combined_Stars-240.9k-yellow?style=flat-square" alt="Stars"/>
+  <img src="https://img.shields.io/badge/Combined_Stars-241.1k-yellow?style=flat-square" alt="Stars"/>
 </p>
 
 ### 🔬 Data Ecosystem
 
 <p>
 <a href="https://github.com/pola-rs/polars"><img src="https://img.shields.io/badge/polars-%E2%AD%90%2040.8k%20%7C%203%20PR-informational?style=flat-square" alt="polars"/></a>
-  <a href="https://github.com/apache/datafusion"><img src="https://img.shields.io/badge/datafusion-%E2%AD%90%209.8k%20%7C%201%20PR-informational?style=flat-square" alt="datafusion"/></a>
+  <a href="https://github.com/apache/datafusion"><img src="https://img.shields.io/badge/datafusion-%E2%AD%90%209.9k%20%7C%201%20PR-informational?style=flat-square" alt="datafusion"/></a>
   <a href="https://github.com/risingwavelabs/risingwave"><img src="https://img.shields.io/badge/risingwave-%E2%AD%90%209.5k%20%7C%201%20PR-informational?style=flat-square" alt="risingwave"/></a>
   <a href="https://github.com/igorbarinov/awesome-data-engineering"><img src="https://img.shields.io/badge/awesome--data--engineering-%E2%AD%90%209.3k%20%7C%201%20PR-informational?style=flat-square" alt="awesome-data-engineering"/></a>
   <a href="https://github.com/lance-format/lance"><img src="https://img.shields.io/badge/lance-%E2%AD%90%207.4k%20%7C%202%20PR-informational?style=flat-square" alt="lance"/></a>
@@ -78,7 +78,7 @@ Contributions to the broader open source ecosystem beyond my own repositories.
   <a href="https://github.com/apache/arrow-nanoarrow"><img src="https://img.shields.io/badge/arrow--nanoarrow-%E2%AD%90%20252%20%7C%201%20PR-informational?style=flat-square" alt="arrow-nanoarrow"/></a>
   <a href="https://github.com/openbrewerydb/openbrewerydb"><img src="https://img.shields.io/badge/openbrewerydb-%E2%AD%90%20225%20%7C%201%20PR-informational?style=flat-square" alt="openbrewerydb"/></a>
   <a href="https://github.com/apache/fluss-rust"><img src="https://img.shields.io/badge/fluss--rust-%E2%AD%90%2059%20%7C%202%20PR-informational?style=flat-square" alt="fluss-rust"/></a>
-  <a href="https://github.com/polynya-dev/pg2iceberg"><img src="https://img.shields.io/badge/pg2iceberg-%E2%AD%90%2037%20%7C%202%20PR-informational?style=flat-square" alt="pg2iceberg"/></a>
+  <a href="https://github.com/polynya-dev/pg2iceberg"><img src="https://img.shields.io/badge/pg2iceberg-%E2%AD%90%2038%20%7C%202%20PR-informational?style=flat-square" alt="pg2iceberg"/></a>
   <a href="https://github.com/ArchAI-Labs/medha"><img src="https://img.shields.io/badge/medha-%E2%AD%90%2031%20%7C%201%20PR-informational?style=flat-square" alt="medha"/></a>
 </p>
 
@@ -112,9 +112,9 @@ Contributions to the broader open source ecosystem beyond my own repositories.
 
 <p>
 <a href="https://github.com/microsoft/winget-pkgs"><img src="https://img.shields.io/badge/winget--pkgs-%E2%AD%90%2011.4k%20%7C%201%20PR-informational?style=flat-square" alt="winget-pkgs"/></a>
-  <a href="https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2"><img src="https://img.shields.io/badge/PathOfBuilding--PoE2-%E2%AD%90%202.0k%20%7C%201%20PR-informational?style=flat-square" alt="PathOfBuilding-PoE2"/></a>
+  <a href="https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2"><img src="https://img.shields.io/badge/PathOfBuilding--PoE2-%E2%AD%90%202.1k%20%7C%201%20PR-informational?style=flat-square" alt="PathOfBuilding-PoE2"/></a>
   <a href="https://github.com/zornade/visura-api"><img src="https://img.shields.io/badge/visura--api-%E2%AD%90%20683%20%7C%201%20PR-informational?style=flat-square" alt="visura-api"/></a>
-  <a href="https://github.com/italia-opensource/awesome-italia-opensource"><img src="https://img.shields.io/badge/awesome--italia--opensource-%E2%AD%90%20339%20%7C%202%20PR-informational?style=flat-square" alt="awesome-italia-opensource"/></a>
+  <a href="https://github.com/italia-opensource/awesome-italia-opensource"><img src="https://img.shields.io/badge/awesome--italia--opensource-%E2%AD%90%20340%20%7C%202%20PR-informational?style=flat-square" alt="awesome-italia-opensource"/></a>
   <a href="https://github.com/datasets/finance-vix"><img src="https://img.shields.io/badge/finance--vix-%E2%AD%90%20106%20%7C%201%20PR-informational?style=flat-square" alt="finance-vix"/></a>
   <a href="https://github.com/piopy/fantacalcio-py"><img src="https://img.shields.io/badge/fantacalcio--py-%E2%AD%90%2069%20%7C%204%20PR-informational?style=flat-square" alt="fantacalcio-py"/></a>
   <a href="https://github.com/informagico/fantavibe"><img src="https://img.shields.io/badge/fantavibe-%E2%AD%90%208%20%7C%201%20PR-informational?style=flat-square" alt="fantavibe"/></a>
