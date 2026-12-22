@@ -38,9 +38,9 @@ Browse the [full project archive](https://andreabozzo.github.io/AndreaBozzo/#wor
 ## Recent writing
 
 <!-- RECENT_WRITING:START -->
+- 2026-12-22: [One Method, Nine Readers: The Arrow C Stream in Python](https://andreabozzo.github.io/AndreaBozzo/blog/en/posts/arrow-c-stream-blog/)
 - 2026-12-08: [Join the Night Watch: What Breaks in Public Data Feeds](https://andreabozzo.github.io/AndreaBozzo/blog/en/posts/what-breaks-in-public-datasets-blog/)
 - 2026-11-20: [Does the Replica Still Match? Disrupting a Postgres to Iceberg CDC Pipeline on Purpose](https://andreabozzo.github.io/AndreaBozzo/blog/en/posts/convergence-rig-blog/)
-- 2026-11-09: [One Year, 24 Posts: What Held Up and What Didn't](https://andreabozzo.github.io/AndreaBozzo/blog/en/posts/one-year-of-writing-blog/)
 <!-- RECENT_WRITING:END -->
 
 The [full blog](https://andreabozzo.github.io/AndreaBozzo/blog/) has posts in English and Italian.
