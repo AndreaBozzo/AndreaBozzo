@@ -53,18 +53,18 @@ Contributions to the broader open source ecosystem beyond my own repositories.
 
 <!-- EXTERNAL_CONTRIBUTIONS:START -->
 <details>
-<summary><strong>70 merged PRs across 34 upstream projects</strong> · 242.1k combined stars</summary>
+<summary><strong>71 merged PRs across 35 upstream projects</strong> · 242.7k combined stars</summary>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Projects-34-blue?style=flat-square" alt="Projects"/>
-  <img src="https://img.shields.io/badge/PRs_Merged-70-success?style=flat-square" alt="PRs Merged"/>
-  <img src="https://img.shields.io/badge/Combined_Stars-242.1k-yellow?style=flat-square" alt="Stars"/>
+  <img src="https://img.shields.io/badge/Projects-35-blue?style=flat-square" alt="Projects"/>
+  <img src="https://img.shields.io/badge/PRs_Merged-71-success?style=flat-square" alt="PRs Merged"/>
+  <img src="https://img.shields.io/badge/Combined_Stars-242.7k-yellow?style=flat-square" alt="Stars"/>
 </p>
 
 ### 🔬 Data Ecosystem
 
 <p>
-<a href="https://github.com/pola-rs/polars"><img src="https://img.shields.io/badge/polars-%E2%AD%90%2040.8k%20%7C%203%20PR-informational?style=flat-square" alt="polars"/></a>
+<a href="https://github.com/pola-rs/polars"><img src="https://img.shields.io/badge/polars-%E2%AD%90%2040.9k%20%7C%203%20PR-informational?style=flat-square" alt="polars"/></a>
   <a href="https://github.com/apache/datafusion"><img src="https://img.shields.io/badge/datafusion-%E2%AD%90%209.8k%20%7C%201%20PR-informational?style=flat-square" alt="datafusion"/></a>
   <a href="https://github.com/risingwavelabs/risingwave"><img src="https://img.shields.io/badge/risingwave-%E2%AD%90%209.5k%20%7C%201%20PR-informational?style=flat-square" alt="risingwave"/></a>
   <a href="https://github.com/igorbarinov/awesome-data-engineering"><img src="https://img.shields.io/badge/awesome--data--engineering-%E2%AD%90%209.4k%20%7C%201%20PR-informational?style=flat-square" alt="awesome-data-engineering"/></a>
@@ -74,6 +74,7 @@ Contributions to the broader open source ecosystem beyond my own repositories.
   <a href="https://github.com/supabase/etl"><img src="https://img.shields.io/badge/etl-%E2%AD%90%202.4k%20%7C%202%20PR-informational?style=flat-square" alt="etl"/></a>
   <a href="https://github.com/lakekeeper/lakekeeper"><img src="https://img.shields.io/badge/lakekeeper-%E2%AD%90%201.6k%20%7C%204%20PR-informational?style=flat-square" alt="lakekeeper"/></a>
   <a href="https://github.com/ddotta/awesome-polars"><img src="https://img.shields.io/badge/awesome--polars-%E2%AD%90%201.1k%20%7C%201%20PR-informational?style=flat-square" alt="awesome-polars"/></a>
+  <a href="https://github.com/apache/arrow-go"><img src="https://img.shields.io/badge/arrow--go-%E2%AD%90%20434%20%7C%201%20PR-informational?style=flat-square" alt="arrow-go"/></a>
   <a href="https://github.com/pganalyze/pg_query.rs"><img src="https://img.shields.io/badge/pg__query.rs-%E2%AD%90%20262%20%7C%201%20PR-informational?style=flat-square" alt="pg_query.rs"/></a>
   <a href="https://github.com/apache/arrow-nanoarrow"><img src="https://img.shields.io/badge/arrow--nanoarrow-%E2%AD%90%20252%20%7C%201%20PR-informational?style=flat-square" alt="arrow-nanoarrow"/></a>
   <a href="https://github.com/openbrewerydb/openbrewerydb"><img src="https://img.shields.io/badge/openbrewerydb-%E2%AD%90%20225%20%7C%201%20PR-informational?style=flat-square" alt="openbrewerydb"/></a>
@@ -86,7 +87,7 @@ Contributions to the broader open source ecosystem beyond my own repositories.
 
 <p>
 <a href="https://github.com/rust-unofficial/awesome-rust"><img src="https://img.shields.io/badge/awesome--rust-%E2%AD%90%2061.8k%20%7C%201%20PR-informational?style=flat-square" alt="awesome-rust"/></a>
-  <a href="https://github.com/tokio-rs/tokio"><img src="https://img.shields.io/badge/tokio-%E2%AD%90%2034.1k%20%7C%202%20PR-informational?style=flat-square" alt="tokio"/></a>
+  <a href="https://github.com/tokio-rs/tokio"><img src="https://img.shields.io/badge/tokio-%E2%AD%90%2034.2k%20%7C%202%20PR-informational?style=flat-square" alt="tokio"/></a>
   <a href="https://github.com/tokio-rs/axum"><img src="https://img.shields.io/badge/axum-%E2%AD%90%2028.3k%20%7C%201%20PR-informational?style=flat-square" alt="axum"/></a>
   <a href="https://github.com/rust-lang/this-week-in-rust"><img src="https://img.shields.io/badge/this--week--in--rust-%E2%AD%90%202.7k%20%7C%201%20PR-informational?style=flat-square" alt="this-week-in-rust"/></a>
   <a href="https://github.com/apache/iceberg-rust"><img src="https://img.shields.io/badge/iceberg--rust-%E2%AD%90%201.5k%20%7C%203%20PR-informational?style=flat-square" alt="iceberg-rust"/></a>
