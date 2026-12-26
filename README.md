@@ -1,39 +1,34 @@
 # Andrea Bozzo
 
-Open source engineer building data platforms, developer tooling, and technical writing around Rust, Python, Go, and modern analytics systems.
+Open source data and software engineer working mostly in Rust, Python and Go.
 
 [Website](https://andreabozzo.github.io/AndreaBozzo/) | [Blog](https://andreabozzo.github.io/AndreaBozzo/blog/) | [LinkedIn](https://www.linkedin.com/in/andrea-bozzo-/) | [Email](mailto:andreabozzo92@gmail.com)
 
 ## Selected work
 
-Systems I actively build. Related papers, integrations, datasets, and distribution repositories are grouped with their parent project.
-
-| Project | Focus |
+| Project | What it is |
 | --- | --- |
-| [dataprof](https://github.com/AndreaBozzo/dataprof) | **v0.15.0**: bounded-memory Rust/Python profiling and pipeline quality gates for CSV, JSON, Parquet, DataFrames, and Arrow streams, with explicit assessment scope and comparable quality reports. Related work includes [Metric Evidence](https://github.com/AndreaBozzo/metric-evidence), a Power BI report with evidence beside each metric; a [dlt/SQL/DuckDB pipeline reference](https://github.com/AndreaBozzo/dataprof-pipeline-reference); a [seven-rule, six-tool comparison of checks and costs](https://github.com/AndreaBozzo/dataprof-dq-comparison); an [ADBC query profiling and type/stream matrix](https://github.com/AndreaBozzo/dataprof-adbc-matrix); a [GitHub Action](https://github.com/AndreaBozzo/dataprof-action) that gates data changes in CI; and a [study of how public Kaggle datasets change between versions](https://github.com/AndreaBozzo/dataprof-kaggle). |
-| [arrow-abi-doctor](https://github.com/AndreaBozzo/arrow-abi-doctor) | Differential testing of the Arrow C Data and C Stream interfaces across real consumers, in isolated processes. |
-| [Tabular Evolution Corpus](https://github.com/AndreaBozzo/tabular-evolution-corpus) | **v0.4.0**: versioned Parquet scenarios of datasets changing shape, with machine-checked manifests, also on [Hugging Face](https://huggingface.co/datasets/AndreaBozzo/tabular-evolution-corpus). |
-| [Nephtys](https://github.com/AndreaBozzo/Nephtys) | A low-footprint, multi-protocol connector for durable NATS JetStream pipelines, backed by an [IEEE UIC 2026 evaluation](https://github.com/AndreaBozzo/uic2026-nephtys). |
+| [dataprof](https://github.com/AndreaBozzo/dataprof) | Data profiling and pipeline quality gates for CSV, JSON, Parquet, DataFrames and Arrow streams, in Rust and Python. [GitHub Action](https://github.com/AndreaBozzo/dataprof-action), [pipeline reference](https://github.com/AndreaBozzo/dataprof-pipeline-reference), [Kaggle study](https://github.com/AndreaBozzo/dataprof-kaggle). |
+| [convergence-rig](https://github.com/AndreaBozzo/convergence-rig) | Disrupts PostgreSQL to Iceberg CDC on purpose, then checks that source and table match exactly. |
+| [arrow-abi-doctor](https://github.com/AndreaBozzo/arrow-abi-doctor) | Tests real consumers of the Arrow C Data and C Stream interfaces in isolated processes. |
+| [Tabular Evolution Corpus](https://github.com/AndreaBozzo/tabular-evolution-corpus) | Versioned Parquet scenarios of datasets changing shape, also on [Hugging Face](https://huggingface.co/datasets/AndreaBozzo/tabular-evolution-corpus). |
+| [Nephtys](https://github.com/AndreaBozzo/Nephtys) | Lightweight stream connector for NATS JetStream, with an [IEEE UIC 2026 paper](https://github.com/AndreaBozzo/uic2026-nephtys). |
 
 <details>
-<summary><strong>More selected work</strong>: open data, knowledge graphs, lakehouse, applied research, and systems work</summary>
+<summary><strong>More selected work</strong></summary>
 
-| Project | Focus |
+| Project | What it is |
 | --- | --- |
-| [Ceres](https://github.com/AndreaBozzo/Ceres) + [Ares](https://github.com/AndreaBozzo/Ares) | **v0.7.0 / v0.4.0**: reproducible open-data harvesting and schema-driven extraction. Ceres powers a [public open-data index](https://huggingface.co/datasets/AndreaBozzo/ceres-open-data-index) and a [Databricks analytics pipeline](https://github.com/AndreaBozzo/databricks-ceres-pipeline). |
-| [GitNodes](https://github.com/AndreaBozzo/gitnodes) | **v0.2.0**: a Git-native, typed knowledge graph for engineering teams and AI agents, accessible through the web UI or MCP. |
-| [dbt-isrm](https://github.com/AndreaBozzo/dbt-isrm) | **Active**: a release matrix for dbt's Information Schema across releases and execution stages. |
-| [dlt + dbt on Databricks](https://github.com/AndreaBozzo/dlt-dbt-databricks) | **Active**: runnable ingestion, transformation, orchestration, and quality-gate examples validated against Databricks and in DuckDB CI. |
-| [OCCAS](https://github.com/AndreaBozzo/occas) | **v0.1.0 research release**: a provenance-backed PX4/ERA5 agreement study; external wind estimates were too imprecise to substitute for onboard estimates under the study's criterion. |
-| [Fantabuddy](https://github.com/AndreaBozzo/fantabuddy) | **v0.5.0 data product**: a local DuckDB history of official player lists, offline Classic/Mantra auction reports, and verifiable Parquet corpus exports. |
-| [DCE](https://github.com/AndreaBozzo/dce) | **Pre-release**: a Rust-native engine for defining, validating, and enforcing data contracts. |
-| [Zero Grappler](https://github.com/AndreaBozzo/zero-grappler) | **Prototype**: a `no_std`, allocation-free async pipeline for embedded sensor, DSP, and inference workloads. |
-| [IcebergSharp](https://github.com/AndreaBozzo/IcebergSharp) | **In development**: .NET Iceberg metadata, Avro manifests, and REST catalog access; scan planning and Parquet data reads remain on the roadmap. |
-| [Lares](https://github.com/AndreaBozzo/lares) | **In use**: a small self-hosted home stack built around failure semantics, with digest-pinned images, application-consistent SQLite snapshots to encrypted offsite backup, and a scripted bare-metal rebuild. |
+| [Ceres](https://github.com/AndreaBozzo/Ceres) + [Ares](https://github.com/AndreaBozzo/Ares) | Open-data metadata harvesting and LLM-based extraction. Ceres feeds a [public index](https://huggingface.co/datasets/AndreaBozzo/ceres-open-data-index). |
+| [GitNodes](https://github.com/AndreaBozzo/gitnodes) | Git-native knowledge graph for engineering teams and AI agents. |
+| [dlt + dbt on Databricks](https://github.com/AndreaBozzo/dlt-dbt-databricks) | Runnable ingestion, transformation and quality-gate examples, also tested on DuckDB in CI. |
+| [publish-barrier](https://github.com/AndreaBozzo/publish-barrier) | Write-audit-publish experiment for Apache Iceberg in Go, gated by dataprof and dbt. |
+| [tidemark](https://github.com/AndreaBozzo/tidemark) | Finished experiment copying NATS JetStream into Iceberg, with the stream position stored in the table. |
+| [OCCAS](https://github.com/AndreaBozzo/occas) | PX4 flight telemetry paired with ERA5 weather data, with full provenance. |
 
 </details>
 
-Browse the [full project archive](https://andreabozzo.github.io/AndreaBozzo/#workbench) or [all repositories](https://github.com/AndreaBozzo?tab=repositories).
+[Full project archive](https://andreabozzo.github.io/AndreaBozzo/#workbench) and [all repositories](https://github.com/AndreaBozzo?tab=repositories).
 
 ## Recent writing
 
@@ -43,13 +38,9 @@ Browse the [full project archive](https://andreabozzo.github.io/AndreaBozzo/#wor
 - 2026-11-20: [Does the Replica Still Match? Disrupting a Postgres to Iceberg CDC Pipeline on Purpose](https://andreabozzo.github.io/AndreaBozzo/blog/en/posts/convergence-rig-blog/)
 <!-- RECENT_WRITING:END -->
 
-The [full blog](https://andreabozzo.github.io/AndreaBozzo/blog/) has posts in English and Italian.
+[Full blog](https://andreabozzo.github.io/AndreaBozzo/blog/) in English and Italian.
 
 ## Open source contributions
-
-Contributions to the broader open source ecosystem beyond my own repositories.
-
-> This section is updated automatically via GitHub Actions.
 
 <!-- EXTERNAL_CONTRIBUTIONS:START -->
 <details>
