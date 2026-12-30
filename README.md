@@ -44,12 +44,12 @@ Open source data and software engineer working mostly in Rust, Python and Go.
 
 <!-- EXTERNAL_CONTRIBUTIONS:START -->
 <details>
-<summary><strong>71 merged PRs across 35 upstream projects</strong> · 243.4k combined stars</summary>
+<summary><strong>71 merged PRs across 35 upstream projects</strong> · 243.5k combined stars</summary>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Projects-35-blue?style=flat-square" alt="Projects"/>
   <img src="https://img.shields.io/badge/PRs_Merged-71-success?style=flat-square" alt="PRs Merged"/>
-  <img src="https://img.shields.io/badge/Combined_Stars-243.4k-yellow?style=flat-square" alt="Stars"/>
+  <img src="https://img.shields.io/badge/Combined_Stars-243.5k-yellow?style=flat-square" alt="Stars"/>
 </p>
 
 ### 🔬 Data Ecosystem
